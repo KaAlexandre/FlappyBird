@@ -238,10 +238,10 @@ class FlappyBird:
             self.state = 'playing'
 
     # ------------------------------------------------------------------
-    # Tela de GAME OVER
+    # Tela de FIM DE JOGO
     # ------------------------------------------------------------------
     def draw_dead_screen(self, mouse):
-        self._draw_text_centered("GAME OVER", self.font_big, self.red, 240, shadow=True)
+        self._draw_text_centered("FIM DE JOGO", self.font_big, self.red, 240, shadow=True)
         self._draw_text_centered(f"Pontuacao: {self.score}", self.font, self.white, 340, shadow=True)
         clicked = self._draw_button("REINICIAR", 490, 430, 300, 70, mouse)
         if clicked:
@@ -249,10 +249,10 @@ class FlappyBird:
             self.state = 'playing'
 
     # ------------------------------------------------------------------
-    # Tela de VITÓRIA
+    # Tela de VITÓRIA AO ATINGIR OS 10 PONTOS
     # ------------------------------------------------------------------
     def draw_win_screen(self, mouse):
-        self._draw_text_centered("VOCE VENCEU!", self.font_big, self.green, 240, shadow=True)
+        self._draw_text_centered("PARABÉNS, VOCE VENCEU!", self.font_big, self.green, 240, shadow=True)
         self._draw_text_centered(f"Pontuacao: {self.score}", self.font, self.white, 340, shadow=True)
         clicked = self._draw_button("JOGAR NOVAMENTE", 390, 430, 500, 70, mouse)
         if clicked:

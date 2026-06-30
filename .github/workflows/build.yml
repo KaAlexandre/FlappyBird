@@ -29,5 +29,5 @@ jobs:
       - name: Publicar EXE como artefato
         uses: actions/upload-artifact@v4
         with:
-          name: FlappyBird-Windows
-          path: dist/FlappyBird.exe
+          name: FlyingBird-Windows
+          path: dist/FlyingBird.exe
