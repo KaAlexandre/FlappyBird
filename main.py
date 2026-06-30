@@ -9,7 +9,7 @@ def resource_path(relative_path):
         return os.path.join(sys._MEIPASS, relative_path)
     return os.path.join(os.path.abspath("."), relative_path)
 
-class FlappyBird:
+class FlyingBird:
     def __init__(self, windows_size):
         self.white  = (255, 255, 255)
         self.black  = (  0,   0,   0)
@@ -19,7 +19,7 @@ class FlappyBird:
         self.sky    = (113, 197, 207)
 
         self.window = pg.display.set_mode(windows_size)
-        pg.display.set_caption("Flappy Bird")
+        pg.display.set_caption("Flying Bird")
 
         pg.font.init()
         self.font       = pg.font.SysFont("Courier New", 50, bold=True)
@@ -302,7 +302,7 @@ class FlappyBird:
 # ======================================================================
 def main():
     pg.init()
-    game = FlappyBird((1280, 720))
+    game = FlyingBird((1280, 720))
 
     while True:
         # Eventos
