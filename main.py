@@ -219,7 +219,7 @@ class FlyingBird:
         self.window.blit(self.bird_img, (self.bird_pos[0], self.bird_pos[1]))
 
         # Título
-        self._draw_text_centered("FLAPPY BIRD", self.font_big, self.white, 180, shadow=True)
+        self._draw_text_centered("FLYING BIRD", self.font_big, self.white, 180, shadow=True)
 
         # Controles
         controls = [
